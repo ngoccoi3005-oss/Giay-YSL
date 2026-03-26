@@ -1,0 +1,257 @@
+/* Giới hạn chiều rộng toàn trang */
+body {
+  max-width: 2000px;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+  color: #000;
+}
+
+.container {
+  max-width: 1200px; /* giới hạn chiều rộng */
+  margin: 0 auto;    /* căn giữa */
+  padding: 0 20px;   /* khoảng cách hai bên */
+
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fffffff9;
+  padding: 0px 40px;
+  color: #0c0c0c;
+}
+.nav-left {
+  display: flex;              /* logo + chữ nằm ngang */
+  align-items: center;        /* căn giữa theo chiều dọc */
+  gap: 0px;                  /* khoảng cách giữa logo và chữ */
+}
+
+.nav-logo {
+  height: 80px;               /* chỉnh kích thước logo */
+}
+
+
+.nav-left .store-title {
+  font-size: 18px;   /* giảm kích thước chữ */
+  font-weight: bold;
+  color: #000;
+  margin: 0;
+  line-height: 1;    /* gọn chiều cao dòng */
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-menu li a {
+  text-decoration: none;
+  color: #0a0a0a;
+  font-size: 16px;
+}
+
+.nav-menu li a:hover {
+  color: #f0c040; /* màu vàng nhấn */
+}
+
+.nav-icons {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-icons img {
+  height: 24px;
+  cursor: pointer;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #000;
+  background-color: #fff;
+}
+
+.store-title {
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #000;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between; /* chia 2 bên */
+  align-items: center;
+  height: 200px;
+  padding: 40px;
+  background-color: #c9d1d6;
+  position: relative;
+}
+
+.hero-left {
+  flex: 1; /* phần text bên trái */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero-text h2 {
+  font-size: 28px;
+  margin: 0;
+  align-items: center;
+}
+
+.shop-btn {
+  margin-top: 20px;
+  padding: 12px 24px;
+  background-color: #63bdf5;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.hero-image img {
+  width: 75%;
+  height: 80%;
+  margin-right: 0; /* bỏ margin thừa */
+  justify-content: flex-end;
+  float: right;
+}
+
+
+.admin-icon {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+.admin-icon img {
+  height: 32px;
+}
+
+.featured {
+  padding: 40px;
+  text-align: center;
+}
+.featured h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* tiêu đề FEATURED PRODUCTS */
+section h2 {
+  margin: 10 auto;
+  text-align: center;
+}
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(1500px, 1fr));
+  gap: 30px;
+}
+
+.product {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 20px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.product img {
+   display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.products h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 cột */
+  gap: 50px; /* khoảng cách nhỏ */
+  row-gap: 30px;  
+  max-width: 1200px; /* giới hạn chiều rộng tổng */
+  margin: 0 auto;   /* căn giữa */
+}
+
+.product-card {
+  border: 1px solid #c9d1d6 ;
+  padding: 20px;
+  text-align: center;
+  max-width: 200px;     /* giới hạn chiều rộng khung */
+  background-color:#c9d1d6 ;
+  margin: 0;
+}
+
+.product-card img {
+  max-width: 100%;
+  height: 200px;
+  object-fit: contain;  /* giữ tỷ lệ hình */
+}
+
+.product-card p {
+  margin: 8px 0 5px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.product-card span {
+  color: #555;
+  font-size: 13px;
+}
+
+footer {
+  background-color: #c9d1d6; /* nền xanh nhạt */
+  color: #000;
+  margin-top: 50px;
+  padding: 5px 0;
+}
+.footer-content {
+  display: flex;
+  justify-content: space-between; /* chia logo bên trái, liên hệ ở giữa */
+  align-items: center;
+
+}
+
+.footer-logo {
+  display: flex;              /* logo + chữ nằm ngang */
+  align-items: center;        /* căn giữa theo chiều dọc */
+  gap: 15px;                  /* khoảng cách giữa logo và chữ */
+}
+
+
+.footer-logo img {
+  height: 60px;
+}
+
+.store-name {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.footer-info {
+  flex: 1; /* chiếm không gian giữa */
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* căn giữa email + phone */
+  gap: 10px;
+}
+
+.footer-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-item img {
+  height: 20px;
+}
+
